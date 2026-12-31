@@ -55,7 +55,7 @@ window.VENUS_DEMOS = [
     "category": "Asynchronous delegation",
     "title": "See the city. Find a flight.",
     "summary": "See how a view of Shanghai leads to a delegated flight search while the video continues.",
-    "takeaway": "The demo follows a Beijing–Shanghai flight request from city recognition to delegation and a spoken result at 24 s. The video continues throughout.",
+    "takeaway": "This V1 illustration combines footage with separate speech clips. The 24 s reply and activity indicators follow a script. Flight availability and tool timing are illustrative.",
     "src": "./assets/demos/shanghai-flights.mp4",
     "playbackSrc": "./assets/demos/shanghai-flights.mp4?v=23",
     "poster": "./assets/demos/shanghai-flights-poster.jpg",
