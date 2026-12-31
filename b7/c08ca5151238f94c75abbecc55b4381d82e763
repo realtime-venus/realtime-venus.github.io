@@ -1,0 +1,27 @@
+assets/demos.js
+  s_4222c6a2e72935::t_3427c161edceb1 58
+assets/versions.css
+  s_4222c6a2e72935::t_7e06617c089342 1-141
+assets/versions.js
+  s_4222c6a2e72935::t_bc5996fb30674c 1-98
+index.html
+  s_4222c6a2e72935::t_7cddfd67b3994f 2-9,11-12,14-18,21-23,27-42,44-67,69,72,153-155
+v1.html
+  s_4222c6a2e72935::t_7e13433fcd7c7c 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b7c08ca5151238f94c75abbecc55b4381d82e763",
+  "prompts": {},
+  "sessions": {
+    "s_4222c6a2e72935": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c721-5691-7e73-903c-cfbab11bb7b2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "RuixiangZhao <62002839+RuixiangZhao@users.noreply.github.com>"
+    }
+  }
+}
