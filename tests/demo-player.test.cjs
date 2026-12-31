@@ -7,7 +7,7 @@ const {parseHTML} = require('linkedom');
 const root = path.join(__dirname, '..');
 
 function setup({saveData = false, effectiveType = '4g', aac = true, hostname = 'localhost'} = {}) {
-  const {document, window: dom} = parseHTML(fs.readFileSync(path.join(root, 'dist/index.html'), 'utf8'));
+  const {document, window: dom} = parseHTML(fs.readFileSync(path.join(root, 'dist/v1.html'), 'utf8'));
   const fire = (el, type) => el.dispatchEvent(new dom.Event(type));
   const create = document.createElement.bind(document), players = [], frames = new Map();
   let serial = 0, observer;

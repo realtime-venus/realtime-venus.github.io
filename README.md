@@ -1,12 +1,18 @@
 # Realtime-Venus
 
-Project website for **Realtime-Venus: A full-duplex interaction system with asynchronous delegation**.
+Project website for [Realtime-Venus-Omni-1.5](https://realtime-venus.github.io/) and [Realtime-Venus V1](https://realtime-venus.github.io/v1.html).
 
-**Public website:** https://realtime-venus.github.io/
+## Realtime-Venus-Omni-1.5
 
-**Android beta:** [Realtime-Venus-0918.apk](https://github.com/realtime-venus/realtime-venus.github.io/releases/download/android-beta-0918/Realtime-Venus-0918.apk) (21.2 MB). The homepage download button links to this GitHub prerelease asset.
+The homepage explains 500 ms turn-taking, compares the two generations and links to the [technical report](https://arxiv.org/abs/2612.45903). Use the version switch in the header to visit V1 and return. Existing bookmarks such as [#demos](https://realtime-venus.github.io/#demos) still open the V1 section. The three recordings and Android beta belong to V1.
 
-## Website content
+Figures 1, 2, 3, 4, 10 and 12 in `dist/assets/v15/` are unchanged renderings from [Zhou et al., Realtime-Venus-Omni-1.5 (2026)](https://arxiv.org/pdf/2612.45903), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+## Realtime-Venus V1
+
+**Android beta:** [Realtime-Venus-0918.apk](https://github.com/realtime-venus/realtime-venus.github.io/releases/download/android-beta-0918/Realtime-Venus-0918.apk) (21.2 MB). The V1 download button links to this GitHub prerelease asset.
+
+### V1 website content
 
 A demo-led presentation of proactive audio–visual interaction, full-duplex speech and asynchronous delegation. The first card plays a real stereo road-trip conversation with synchronized dialogue and a waveform measured from its two audio channels. The second card plays a recorded microwave scene with synchronized user and model dialogue and English subtitles. The third card pairs Shanghai landmark footage with the supplied user and assistant speech clips to illustrate a delegated flight search. All three scenes share a compact two-column layout: media and playback controls on the left, synchronized conversation and model state on the right. The conversation scrolls independently and follows new messages only while the visitor is near the bottom; scene notes and the complete transcript expand on demand. Narrow screens stack the same player and conversation. Visitors can play, pause, scrub, choose 1×/1.5×/2× playback, jump to chapters, watch a key moment, replay, and expand the complete transcript. All three players provide volume controls and use their native media clocks to drive the interface; both videos also provide captions and full-screen controls. Research highlights, expandable system and evaluation details, and a copyable citation follow the demos.
 
@@ -40,7 +46,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 Run the timeline regression checks with `node --test tests/demo-timeline.test.cjs`. For the complete suite, run `npm ci --prefix tests` and `npm test --prefix tests`; the player tests cover delayed media events, buffering, scene reuse, reduced-data preloading, scrub-and-resume behavior, native-clock rendering, and stale callbacks. They cover overlapping delegation/input, interruption handling, the recorded microwave subtitle interval, the assembled delegation timeline, rewinding and completion.
 
-## Add recorded demos
+## Add recorded demos to V1
 
 Edit `dist/assets/demos.js`. For an existing scene, set `type` to `audio` or `video` and add a direct media URL or a path to a file inside `dist/`. Native media playback drives the shared, keyboard-accessible controls and never autoplays. Update the scene title, summary, source, duration, opening, phases, chapter marks and timed events to describe the real recording. Activity indicators illustrate the scene rather than reporting live model telemetry. Use a preview server with byte-range support to check recording seeking.
 
@@ -60,7 +66,9 @@ Edit `dist/assets/demos.js`. For an existing scene, set `type` to `audio` or `vi
 
 ## Files
 
-- `dist/index.html`: page content and navigation.
+- `dist/index.html`: Omni 1.5 homepage.
+- `dist/v1.html`: V1 page, recordings and original report.
+- `dist/assets/versions.css` and `dist/assets/versions.js`: version switch, legacy links and Omni 1.5 presentation.
 - `dist/assets/site.css`: responsive styling.
 - `dist/assets/site.js`: walkthroughs, video playback and citation copying.
 - `dist/assets/team-work.js`: click-to-load video gallery and playback coordination.
